@@ -1,0 +1,1 @@
+{ "extends": "../../tooling/tsconfig/tsconfig.base.json", "compilerOptions": { "outDir": "./dist" }, "include": ["src/**/*"] }

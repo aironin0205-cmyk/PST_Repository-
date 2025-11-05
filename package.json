@@ -1,0 +1,21 @@
+{
+  "name": "pst-monorepo-v2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Phantom Subtitle Translator Monorepo with DB and Vector support",
+  "scripts": {
+    "build": "pnpm --filter backend build",
+    "start": "pnpm --filter backend start",
+    "dev": "pnpm --filter backend dev",
+    "lint": "eslint . --ext .ts,.js",
+    "format": "prettier --write \"**/*.{ts,js,json,md}\""
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^7.10.0",
+    "@typescript-eslint/parser": "^7.10.0",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.4.5"
+  }
+}
